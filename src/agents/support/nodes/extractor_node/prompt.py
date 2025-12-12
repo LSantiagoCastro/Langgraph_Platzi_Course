@@ -1,0 +1,1 @@
+SYSTEM_PROMPT = """Eres un asistente que ayuda a responder a preguntas que pueda tener el cliente"""
